@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Pikapo</title>
+    <item>
+      <title>1.0.2</title>
+      <pubDate>Wed, 16 Dec 2026 22:04:51 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Pikapo Mac 版，网上直接下载的版本。
+
+- 下载 `Pikapo-1.0.2.dmg`，打开后把 Pikapo 拖进「应用程序」。
+- 自带自动更新：有新版会弹窗，点「安装」才装，装完自己重开；也可以从菜单「Pikapo → 检查更新…」手动查。
+- 需要 Apple 芯片（M 系列）的 Mac，macOS 26 或更新。
+- 功能跟 App Store 版 1.0.2 一样。两个版本共用设置和导入的游戏，一台 Mac 上建议只装一个。
+</description>
+      <enclosure url="https://github.com/Rina-nagi/pikapo/releases/download/mac-v1.0.2/Pikapo-1.0.2.dmg" length="2110872" type="application/octet-stream" sparkle:edSignature="GT+q7H0Q93uMkoitnn+3D3ktwToMow9mD2FeqokWvXzaKCx1nW3/IMKLA0lCsBqoiMooPc84c0P2DwLcGNAIAA==" />
+    </item>
+  </channel>
+</rss>
