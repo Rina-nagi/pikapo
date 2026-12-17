@@ -3,6 +3,19 @@
   <channel>
     <title>Pikapo</title>
     <item>
+      <title>1.0.3</title>
+      <pubDate>Thu, 17 Dec 2026 03:36:31 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- 修好了 Mac 上「导入文件」选完预翻译文件以后没反应的问题。
+- 已经装了 1.0.2 的会弹自动更新，点「安装」就行；新装的下载 `Pikapo-1.0.3.dmg`，打开后把 Pikapo 拖进「应用程序」。
+- 需要 Apple 芯片（M 系列）的 Mac，macOS 26 或更新。
+- 跟 App Store 版共用设置和导入的游戏，一台 Mac 上建议只装一个。
+</description>
+      <enclosure url="https://github.com/Rina-nagi/pikapo/releases/download/mac-v1.0.3/Pikapo-1.0.3.dmg" length="2110541" type="application/octet-stream" sparkle:edSignature="8+MHof9b00fOJDSL34nOfSJOOBJcE2AbrxJ7g74rIPdtu2KWqr/OCL3wneRo7IQgxIL3uG2gavsi0lIxOHtcBQ==" />
+    </item>
+    <item>
       <title>1.0.2</title>
       <pubDate>Wed, 16 Dec 2026 22:04:51 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
