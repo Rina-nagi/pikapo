@@ -3,6 +3,23 @@
   <channel>
     <title>Pikapo</title>
     <item>
+      <title>1.0.4</title>
+      <pubDate>Mon, 21 Dec 2026 14:41:39 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- 画面更清楚：自动挑档改成清晰优先；设置「画面」里也可以手选档位。
+- 修好了画面发灰、中间调偏亮：自动认 Switch 的 RGB 范围（有限、全色域都能认回来），设置里也可以手选；颜色跟游戏机原画面对得上。
+- Switch 停在设置页、游戏少的主菜单这类很素的画面时，不会再一直停在「等画面」。
+- 打字机效果一个字一个字出来的台词，不会再被当成同一句漏翻。
+- 等卡页照实说卡在哪一步；设置里可以导出诊断信息，发到 Pikapo@naginana.com 帮我们查问题。
+- 装好后的程序名统一叫 Pikapo；英文、繁体中文系统上，相机和麦克风的授权说明跟系统语言一致。
+- 已经装了 1.0.3 的会弹自动更新，点「安装」就行；新装的下载 `Pikapo-1.0.4.dmg`，打开后把 Pikapo 拖进「应用程序」。
+- 需要 Apple 芯片（M 系列）的 Mac，macOS 26 或更新。
+</description>
+      <enclosure url="https://github.com/Rina-nagi/pikapo/releases/download/mac-v1.0.4/Pikapo-1.0.4.dmg" length="2212030" type="application/octet-stream" sparkle:edSignature="0gVAJnl4rar23l0CMZlBvbF22wpBECME76H1OdHdmWV0LMXUOpj2muVE65r+L6JVuUmW3ije9/LtXNUJjTfeCA==" />
+    </item>
+    <item>
       <title>1.0.3</title>
       <pubDate>Thu, 17 Dec 2026 03:36:31 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
