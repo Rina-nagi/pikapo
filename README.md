@@ -16,6 +16,6 @@ A live Japanese-to-Chinese game translator for iPad, Mac and Android. ／ iPad�
 
 > The Mac App Store version is in review. You can also download the dmg directly: Apple silicon Mac, macOS 26 or later, updates itself. ／ Mac App Store 版は審査中です。dmg を直接ダウンロードすることもできます（Apple シリコン搭載の Mac、macOS 26 以降、自動アップデート対応）。
 
-**安卓 · Android**：[下载 apk](https://github.com/Rina-nagi/pikapo/releases/tag/android-v1.0.3)。安装前先在手机上允许安装未知来源的 App；以前装过测试版的，先卸载再装。
+**安卓 · Android**：[下载 apk](https://github.com/Rina-nagi/pikapo/releases/tag/android-v1.0.4)。安装前先在手机上允许安装未知来源的 App；以前装过测试版的，先卸载再装。
 
 > Download the apk. Allow installing apps from unknown sources first; if you installed a test build before, uninstall it first. ／ apk をダウンロード。先に「提供元不明のアプリ」のインストールを許可してください。テスト版を入れていた場合は、先にアンインストールしてください。
