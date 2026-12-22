@@ -12,7 +12,7 @@ A live Japanese-to-Chinese game translator for iPad, Mac and Android. ／ iPad�
 
 > App Store (Japan, Hong Kong, US), iPadOS 26 or later. No Apple ID in those regions? Try the TestFlight beta: install Apple’s TestFlight app, then open the test link. Beta builds need updating about every 90 days; the regular version is on the App Store. ／ App Store（日本・香港・アメリカ）、iPadOS 26 以降。これらの地域の Apple ID がない場合は、TestFlight のテスト版を試してみてください。App Store で「TestFlight」を入れてから、テスト用リンクを開いてください。テスト版はおよそ 90 日ごとに更新が必要です。正式版は App Store から。
 
-**Mac**：Mac App Store 版正在审核；也可以[直接下载 dmg](https://github.com/Rina-nagi/pikapo/releases/tag/mac-v1.0.3)，需要 Apple 芯片（M 系列）的 Mac、macOS 26 或更新，自带自动更新。
+**Mac**：Mac App Store 版正在审核；也可以[直接下载 dmg](https://github.com/Rina-nagi/pikapo/releases/tag/mac-v1.0.4)，需要 Apple 芯片（M 系列）的 Mac、macOS 26 或更新，自带自动更新。
 
 > The Mac App Store version is in review. You can also download the dmg directly: Apple silicon Mac, macOS 26 or later, updates itself. ／ Mac App Store 版は審査中です。dmg を直接ダウンロードすることもできます（Apple シリコン搭載の Mac、macOS 26 以降、自動アップデート対応）。
 
