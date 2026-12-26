@@ -3,6 +3,19 @@
   <channel>
     <title>Pikapo</title>
     <item>
+      <title>1.0.5</title>
+      <pubDate>Sat, 26 Dec 2026 11:10:40 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- 新增「全屏模式」：不用画框，整屏认字，译文直接盖在原文的位置上。菜单「翻译 → 换成全屏模式」，或者画面右上角「⋯」旁边的「对话框」按钮，就能在对话框模式和全屏模式之间切换。
+- 修正人物立绘一直在动（比如 Live2D）的游戏里台词不翻译的问题：画面一直在动时改看文字，字停下来就翻。
+- 已经装了 1.0.4 的会弹自动更新，点「安装」就行；新装的下载 `Pikapo-1.0.5.dmg`，打开后把 Pikapo 拖进「应用程序」。
+- 需要 Apple 芯片（M 系列）的 Mac，macOS 26 或更新。
+</description>
+      <enclosure url="https://github.com/Rina-nagi/pikapo/releases/download/mac-v1.0.5/Pikapo-1.0.5.dmg" length="2373387" type="application/octet-stream" sparkle:edSignature="IKCTe8Ja0rsxzWUSWvw5bn7Bh1G94bqy5kyf86QgkVHqoQKA+1w9TN7/ctNRW9oIwkWLK1p0wcTFwi8LYTcXDQ==" />
+    </item>
+    <item>
       <title>1.0.4</title>
       <pubDate>Mon, 21 Dec 2026 14:41:39 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
